@@ -1,0 +1,44 @@
+/* Tema hijau untuk website */
+:root {
+  --bg: #0b2210;       /* hijau tua untuk background utama */
+  --primary: #4caf50;  /* hijau cerah untuk aksen */
+  --accent: #8bc34a;   /* hijau muda */
+  --text: #f0f7f0;     /* teks putih kehijauan */
+  --muted: #c8d8c8;    /* teks abu kehijauan */
+  --border: #1d3b20;   /* garis hijau gelap */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #1b4d1b, var(--bg));
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container { width: 90%; max-width: 1000px; margin: auto; }
+
+/* Header & navigasi */
+.header { background: rgba(18,59,63,0.4); border-bottom: 1px solid var(--border); }
+.brand { display: flex; align-items: center; gap: 10px; padding: 10px 0; }
+.brand-logo { width: 30px; height: 30px; background: var(--accent); border-radius: 6px; }
+.nav { display: flex; gap: 12px; }
+.nav a { 
+  color: var(--text); 
+  padding: 6px 12px; 
+  border-radius: 6px; 
+  transition: background 0.3s, color 0.3s;
+}
+.nav a.active { background: rgba(76,175,80,0.3); }
+.nav a:hover { background: var(--primary); color: #fff; }
+
+/* Hero & card */
+.hero { display: grid; gap: 20px; grid-template-columns: 1fr 1fr; margin: 20px 0; }
+.hero-card { background: rgba(18,59,63,0.3); padding: 20px; border-radius: 12px; transition: transform 0.2s; }
+.hero-card:hover { transform: translateY(-4px); }
+.card { background: rgba(18,59,63,0.3); padding: 16px; border-radius: 12px; margin: 10px 0; transition: transform 0.2s; }
+.card:hover { transform: scale(1.02); }
+.card img { width: 100%; border-radius: 8px; }
+
+/* Footer */
+.footer { margin-top: 30px; padding: 15px 0; border-top: 1px solid var(--border); color: var(--muted); text-align: center; }
